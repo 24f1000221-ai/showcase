@@ -1,1 +1,39 @@
+{
+  "metadata": {
+    "email": "24f1000221@ds.study.iitm.ac.in",
+    "version": "39fd8142"
+  },
+  "products": [
+    { "id": 1, "name": "Laptop Pro 15", "category": "electronics", "price": 1200.50, "stock": 10, "rating": 4.5 },
+    { "id": 2, "name": "Wireless Headphones", "category": "electronics", "price": 150.30, "stock": 360, "rating": 4.2 },
 
+    { "id": 3, "name": "Office Chair", "category": "furniture", "price": 320.00, "stock": 25, "rating": 4.0 },
+    { "id": 4, "name": "Standing Desk", "category": "furniture", "price": 540.99, "stock": 12, "rating": 4.3 },
+    { "id": 5, "name": "Bookshelf", "category": "furniture", "price": 210.00, "stock": 18, "rating": 4.1 },
+
+    { "id": 6, "name": "Running Shoes", "category": "fashion", "price": 89.99, "stock": 50, "rating": 4.4 },
+    { "id": 7, "name": "Denim Jacket", "category": "fashion", "price": 120.00, "stock": 35, "rating": 4.3 },
+    { "id": 8, "name": "Leather Belt", "category": "fashion", "price": 45.00, "stock": 60, "rating": 4.1 },
+
+    { "id": 9, "name": "Blender", "category": "home", "price": 75.00, "stock": 40, "rating": 4.2 },
+    { "id": 10, "name": "Air Purifier", "category": "home", "price": 199.99, "stock": 22, "rating": 4.4 },
+    { "id": 11, "name": "Microwave Oven", "category": "home", "price": 250.00, "stock": 15, "rating": 4.3 },
+
+    { "id": 12, "name": "Yoga Mat", "category": "sports", "price": 30.00, "stock": 80, "rating": 4.5 },
+    { "id": 13, "name": "Dumbbell Set", "category": "sports", "price": 95.00, "stock": 20, "rating": 4.6 },
+    { "id": 14, "name": "Tennis Racket", "category": "sports", "price": 150.00, "stock": 14, "rating": 4.4 },
+
+    { "id": 15, "name": "Notebook", "category": "stationery", "price": 5.50, "stock": 200, "rating": 4.0 },
+    { "id": 16, "name": "Pen Set", "category": "stationery", "price": 12.00, "stock": 150, "rating": 4.1 },
+    { "id": 17, "name": "Marker Pack", "category": "stationery", "price": 18.00, "stock": 90, "rating": 4.2 },
+
+    { "id": 18, "name": "Water Bottle", "category": "accessories", "price": 25.00, "stock": 70, "rating": 4.3 },
+    { "id": 19, "name": "Backpack", "category": "accessories", "price": 65.00, "stock": 45, "rating": 4.5 }
+  ],
+  "aggregations": {
+    "electronics": {
+      "count": 2,
+      "inventoryValue": 66147.40
+    }
+  }
+}
